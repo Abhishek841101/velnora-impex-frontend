@@ -63,15 +63,25 @@ export default function ProductCard({ product }: ProductCardProps) {
           </p>
         )}
 
-        <div className="mt-auto pt-4">
-          <Link
-            href={`/contact?product=${encodeURIComponent(product.name)}`}
-            className="flex w-full items-center justify-center gap-2 rounded-md bg-[#0862C5] px-3 py-2.5 text-sm font-bold text-white transition hover:bg-blue-800"
-          >
-            Get Quote
-            <ArrowRight size={16} />
-          </Link>
-        </div>
+        
+<div className="mt-auto flex gap-2 pt-4">
+  <Link
+    href={`/products/${product.slug}`}
+    className="flex flex-1 items-center justify-center gap-1 rounded-md border border-[#0862C5] px-2 py-2.5 text-xs font-bold text-[#0862C5] transition hover:bg-blue-50 sm:text-sm"
+  >
+    View Details
+    <ArrowRight size={15} />
+  </Link>
+
+  <Link
+    href={`/contact?product=${encodeURIComponent(product.name)}`}
+    className="flex flex-1 items-center justify-center gap-1 rounded-md bg-[#0862C5] px-2 py-2.5 text-xs font-bold text-white transition hover:bg-blue-800 sm:text-sm"
+  >
+    Get Quote
+    <ArrowRight size={15} />
+  </Link>
+</div>
+
       </div>
     </div>
   );
