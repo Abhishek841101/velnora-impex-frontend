@@ -1,31 +1,37 @@
 
+import Image from "next/image";
 import {
   BadgeCheck,
-  Building2,
   Mail,
   PhoneCall,
   ShieldCheck,
 } from "lucide-react";
+import Link from "next/link";
 
 export default function Header() {
   return (
     <header className="w-full border-b border-slate-200 bg-white">
       <div className="mx-auto flex min-h-[62px] max-w-[1440px] items-center justify-between gap-3 px-4 py-2 lg:px-10">
 
-        {/* Brand */}
-        <a
-          href="/"
-          className="flex shrink-0 items-center gap-3"
-          aria-label="Velnora Impex Home"
-        >
-          <div className="flex h-11 w-11 items-center justify-center rounded-full border-2 border-amber-400 bg-slate-50">
-            <Building2 className="h-7 w-7 text-[#173B70]" />
-          </div>
+     {/* Brand Logo + Company Name */}
+<Link
+  href="/"
+  className="flex shrink-0 items-center gap-3"
+  aria-label="Velnora Impex Home"
+>
+  <Image
+    src="/logo.jpg"
+    alt="Velnora Impex Logo"
+    width={65}
+    height={65}
+    priority
+    className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+  />
 
-          <span className="whitespace-nowrap text-lg font-extrabold tracking-tight text-[#10233F] sm:text-2xl">
-            Velnora Impex
-          </span>
-        </a>
+  <span className="whitespace-nowrap text-lg font-extrabold tracking-tight text-[#10233F] sm:text-2xl">
+    Velnora Impex
+  </span>
+</Link>
 
         {/* Company Highlights */}
         <div className="hidden items-center gap-5 xl:flex">

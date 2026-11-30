@@ -24,7 +24,7 @@ export default function HeroBanner() {
 
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold text-white sm:text-sm">
               <ShieldCheck size={17} />
-              Trusted Pharmaceutical Trading Partner
+              Trusted Pharmaceutical Trader Partner
             </div>
 
             <h1 className="text-3xl font-extrabold leading-tight text-white sm:text-4xl lg:text-5xl">

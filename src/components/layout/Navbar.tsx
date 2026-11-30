@@ -3,6 +3,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   Menu,
   Search,
@@ -25,7 +26,19 @@ export default function Navbar() {
 
   return (
     <nav className="relative z-40 w-full bg-[#172536] text-white shadow-md">
-      <div className="mx-auto flex min-h-[43px] max-w-[1440px] items-center justify-between gap-5 px-4 lg:px-8">
+      <div className="mx-auto flex min-h-[65px] max-w-[1440px] items-center justify-between gap-4 px-4 lg:px-8">
+
+        {/* Logo */}
+        {/* <Link href="/" className="flex shrink-0 items-center">
+          <Image
+            src="/logo.jpg"
+            alt="Velnora Impex Logo"
+            width={180}
+            height={60}
+            priority
+            className="h-12 w-auto object-contain"
+          />
+        </Link> */}
 
         {/* Mobile Menu Button */}
         <button
@@ -39,12 +52,11 @@ export default function Navbar() {
         </button>
 
         {/* Desktop Navigation */}
-        <div className="hidden items-center gap-9 lg:flex">
+        <div className="hidden items-center gap-7 lg:flex">
           <Link
             href="/products"
             className="flex items-center gap-2 text-sm font-semibold transition hover:text-blue-300"
           >
-            <Menu size={17} />
             Our Products
           </Link>
 
@@ -88,7 +100,7 @@ export default function Navbar() {
             </button>
           </form>
 
-          {/* Admin Login Button */}
+          {/* Admin Login */}
           <Link
             href="/admin/login"
             className="inline-flex shrink-0 items-center gap-1.5 rounded-md bg-cyan-400 px-3 py-2 text-xs font-bold text-[#10243B] transition hover:bg-white sm:px-4 sm:text-sm"
